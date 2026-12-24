@@ -1,8 +1,8 @@
 // Nightfall backend — one shared deck, live lobby, persistent Elo.
 // Needs a Redis store attached in Vercel (Storage tab).
 
-const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
-const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+const URL_ = process.env.NEW_KV_REST_API_URL || process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
+const TOKEN = process.env.NEW_KV_REST_API_TOKEN || process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
 
 const TTL = 43200;          // a running game lives 12 hours
 const LOBBY_TTL = 3600;     // a lobby nobody starts frees its code after an hour
